@@ -1,0 +1,202 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Required field style */
+.required {
+  color: red;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+/* Page background */
+body {
+  background: linear-gradient(to right, #f0f2f5, #dce9f9);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* Card effect */
+.card.container {
+  font-weight: 600;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.card.container:hover {
+  transform: scale(1.01);
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  color: #003147; /* dark navy blue */
+}
+
+/* Buttons with bold blue gradient */
+.btn {
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: #fff;
+  border: none;
+}
+.btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  background: linear-gradient(90deg, #0056b3, #007bff);
+}
+
+/* Print button in bold orange-red for contrast */
+.printCV {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.printCV:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 15px rgba(255, 65, 108, 0.6);
+  letter-spacing: 1px;
+}
+
+/* Form inputs */
+.form-control {
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.6);
+  transform: scale(1.02);
+}
+
+/* CV Template */
+.cv .container {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 1000px;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  box-shadow: 0 35px 55px rgba(0, 0, 0, 0.1);
+  margin: 50px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  animation: fadeIn 1s ease forwards;
+}
+
+.cv .container .left {
+  position: relative;
+  background: #003147;
+  padding: 40px;
+  animation: slideInLeft 1s ease forwards;
+}
+
+.cv .text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cv .text .pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  object-fit: cover;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.cv .text h2 {
+  color: #fff;
+  font-size: 1.5em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.cv .text span {
+  font-size: 1em;
+  font-weight: 400;
+  color: #e0e0e0;
+}
+
+.cv .info, .cv .edu, .cv .lang {
+  margin-top: 30px;
+}
+.cv .title {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.cv .info ul li, .cv .edu li, .cv .lang li {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+/* Right side */
+.cv .container .right {
+  background: #fff;
+  padding: 40px;
+}
+
+.cv .right h2 {
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #007bff; /* bright blue headings */
+}
+
+.cv .right .about p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+  text-align: justify;
+}
+
+.cv .exp li {
+  padding: 10px;
+  list-style: square;
+  color: #007bff;
+  font-size: 18px;
+}
+
+.cv .exp .skills li h4 {
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #003147;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+@keyframes slideInLeft {
+  from {opacity: 0; transform: translateX(-50px);}
+  to {opacity: 1; transform: translateX(0);}
+}
